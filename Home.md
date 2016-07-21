@@ -8,9 +8,11 @@
 
 ## Usage
 
-* `dxl help displays` a help message.
-* `dxl scan portname` scans all baudrates, IDs and protocol for an answering Dynamixel device.
+**`dxl help`** displays a help message.
+
+**`dxl scan portname`** scans all baudrates, IDs and protocol for an answering Dynamixel device.
+
     Example:
-    pi@raspberrypi:~/develop/github/dxl $ ./dxl scan /dev/ttyUSB0
+    ./dxl scan /dev/ttyUSB0
     61% > Model 1030 found as ID1 using protocol 2 at 1000000 bps.
     100% > Done.
