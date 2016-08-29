@@ -57,7 +57,7 @@
     [048]    RAM,RW Lowest byte of Punch..............................   0.000000 [%%]
     [073]    RAM,RW Goal Acceleration.................................   0.000000 [deg/s/s]
 
-**`dxl read portname baudrate startid nbid proto addr length sign`** read nbid devices starting from ID startid length bytes at address addr.
+**`dxl read portname baudrate startid nbid proto addr length sign`** read `nbid` devices starting from ID `startid` picking `length` bytes at address `addr`.
 
     Example:
     ./dxl read /dev/ttyUSB0 3000000 1 1 1 22 1 0
