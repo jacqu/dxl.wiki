@@ -16,3 +16,43 @@
     ./dxl scan /dev/ttyUSB0
      61% > Model 1030 found as ID1 using protocol 2 at 1000000 bps.
     100% > Done.
+
+**`dxl status portname baudrate devid proto`** display full status of the Dynamixel.
+
+    Example:
+    ./dxl status /dev/ttyUSB0 3000000 1 1
+    ▶▶▶ MX28 as ID1 using protocol 1 at 3000000 bps ◀◀◀
+    [000] EEPROM,RO Model number......................................         29 [NA]
+    [002] EEPROM,RO Information on the version of firmware............         37 [NA]
+    [003] EEPROM,RW ID of Dynamixel...................................          1 [NA]
+    [004] EEPROM,RW Baud Rate of Dynamixel............................        252 [NA]
+    [005] EEPROM,RW Return Delay Time.................................   0.000000 [us]
+    [006] EEPROM,RW Clockwise Angle Limit.............................          0 [counts]
+    [008] EEPROM,RW Counterclockwise Angle Limit......................          0 [counts]
+    [011] EEPROM,RW Internal Temperature Limit........................         80 [°C]
+    [012] EEPROM,RW Lowest Voltage Limit..............................   6.000000 [V]
+    [013] EEPROM,RW Highest Voltage Limit.............................  16.000000 [V]
+    [014] EEPROM,RW Maximum Torque.................................... 102.300000 [%%]
+    [016] EEPROM,RW Status Return Level...............................          2 [NA]
+    [017] EEPROM,RW LED for Alarm.....................................         36 [NA]
+    [018] EEPROM,RW Shutdown for Alarm................................         36 [NA]
+    [020] EEPROM,RW Multi-turn offset.................................          0 [counts]
+    [022] EEPROM,RW Resolution divider................................          4 [NA]
+    [024]    RAM,RW Torque On/Off.....................................          0 [NA]
+    [025]    RAM,RW LED On/Off........................................          0 [NA]
+    [026]    RAM,RW Derivative Gain...................................          0 [NA]
+    [027]    RAM,RW Integral Gain.....................................          0 [NA]
+    [028]    RAM,RW Proportional Gain.................................          0 [NA]
+    [030]    RAM,RW Goal Position.....................................   0.000000 [deg]
+    [032]    RAM,RW Goal Speed........................................   0.000000 [RPM]
+    [034]    RAM,RW Torque Limit...................................... 102.300000 [%%]
+    [036]    RAM,RO Current Position..................................  33.046875 [deg]
+    [038]    RAM,RO Current Speed.....................................   0.000000 [RPM]
+    [040]    RAM,RO Current Torque....................................   0.000000 [%%]
+    [042]    RAM,RO Current Supplied Voltage..........................  12.000000 [V]
+    [043]    RAM,RO Current Temperature...............................         40 [°C]
+    [044]    RAM,RO Instruction is registered.........................          0 [NA]
+    [046]    RAM,RO Device in motion..................................          0 [NA]
+    [047]    RAM,RW Locking EEPROM....................................          0 [NA]
+    [048]    RAM,RW Lowest byte of Punch..............................   0.000000 [%%]
+    [073]    RAM,RW Goal Acceleration.................................   0.000000 [deg/s/s]
