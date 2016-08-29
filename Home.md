@@ -63,3 +63,8 @@
     ./dxl read /dev/ttyUSB0 3000000 1 1 1 22 1 0
     dxl_read: reading 1 byte(s) at address 22 ...
     ID1: 4
+
+**`dxl write portname baudrate startid nbid proto addr length datai`** write `length` bytes at address `addr` on `nbid` devices starting from ID `startid`.
+
+    ./dxl write /dev/ttyUSB0 3000000 1 1 1 22 1 4
+    dxl_write: writing 1 byte(s) at address 22 ... done.
