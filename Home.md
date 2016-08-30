@@ -2,7 +2,7 @@
 
 ## Features
 
-This program is based on [Robotis Dynamixel SDK](https://github.com/ROBOTIS-GIT/DynamixelSDK). If bugs are found in the SDK, they will be ported into this project. It is a simple Linux command line application written in C that can also be used as an API (by removing the `main()` function). All files of the Dynamixel SDK have been merged into two files for convenience: `dxl.c `and `dxl.h`. Some bugs found in the SDK have been corrected (these have been signaled to the main developer).
+This program is based on the [Robotis Dynamixel SDK](https://github.com/ROBOTIS-GIT/DynamixelSDK). If bugs are found in the SDK, they will be ported into this project. It is a simple Linux command line application written in C that can also be used as an API (by removing the `main()` function). All files of the Dynamixel SDK have been merged into two files for convenience: `dxl.c `and `dxl.h`. Some bugs found in the SDK have been corrected (these have been signaled to the main developer).
 
 It supports the following Dynamixel devices:
 * XM430 W210,
