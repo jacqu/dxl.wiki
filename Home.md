@@ -6,7 +6,7 @@ This program is based on [Robotis Dynamixel SDK](https://github.com/ROBOTIS-GIT/
 
 It supports the following Dynamixel devices:
 * XM430 W210,
-* XM430_W350,
+* XM430 W350,
 * MX12W,
 * MX28,
 * MX64.
