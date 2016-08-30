@@ -21,6 +21,22 @@ It supports the following Dynamixel devices:
 
 **`dxl help`** displays a help message.
 
+**`dxl ping portname baudrate devid proto`** send a ping instruction to the device `devid` at `baudrate` bps using protocol version `proto`.
+
+    Example:
+    ./dxl ping /dev/ttyUSB0 3000000 1 1
+    dxl_ping: round-trip duration = 2748 us.
+    dxl_ping: round-trip duration = 2615 us.
+    dxl_ping: round-trip duration = 2680 us.
+    dxl_ping: round-trip duration = 2699 us.
+    dxl_ping: round-trip duration = 2881 us.
+    dxl_ping: round-trip duration = 2639 us.
+    dxl_ping: round-trip duration = 2695 us.
+    dxl_ping: round-trip duration = 2826 us.
+    dxl_ping: round-trip duration = 2699 us.
+    dxl_ping: round-trip duration = 2837 us.
+    dxl_ping: round-trip duration = 2700 us
+
 **`dxl scan portname`** scans all baudrates, IDs and protocols for an answering Dynamixel device.
 
     Example:
